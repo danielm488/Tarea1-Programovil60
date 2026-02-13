@@ -58,6 +58,12 @@ const getMessage =()=>{
             />
       </View>
       <Text style={styles.Message}>El valor es {valor}</Text>
+      <View style={styles.wrapper}>
+        <CustomImput
+        typeInput='3'
+        />
+
+      </View>
     </View>
     </View>
   );
